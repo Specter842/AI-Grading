@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from 'next/server';
 
-const FREEIMAGE_API_KEY = '6d207e02198a847aa98d0a2a901485a5';
+const FREEIMAGE_API_KEY = '[image.api.key]';
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
 
 async function uploadImage(file: File): Promise<string | null> {
