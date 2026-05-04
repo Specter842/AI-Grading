@@ -5,8 +5,7 @@ A revolutionary AI-powered educational platform that transforms learning through
 ## ✨ Features
 
 ### 📝 Smart Paper Evaluation System
-
-grAIder's flagship feature is its intelligent automated paper evaluation system that revolutionizes the traditional grading process. Our advanced AI analyzes student responses with human-like understanding while providing detailed, constructive feedback.
+This project's flagship feature is its intelligent automated paper evaluation system that revolutionizes the traditional grading process. Our advanced AI analyzes student responses with human-like understanding while providing detailed, constructive feedback.
 
 
 
