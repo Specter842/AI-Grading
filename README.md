@@ -2,11 +2,6 @@
 
 A revolutionary AI-powered educational platform that transforms learning through intelligent automated paper evaluation. Built with Next.js 15, TypeScript, and cutting-edge AI integration.
 
-!\[AI Education Platform](https://img.shields.io/badge/AI-Education-00ff88?style=for-the-badge\&logo=openai\&logoColor=white)
-!\[Next.js](https://img.shields.io/badge/Next.js\_15-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-!\[TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
-!\[Tailwind CSS](https://img.shields.io/badge/Tailwind\_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-
 ## ✨ Features
 
 ### 📝 Smart Paper Evaluation System
@@ -121,7 +116,4 @@ Create a `.env.local` file in the root directory:
 5. **Open your browser**
 Navigate to [http://localhost:3000](http://localhost:3000)
 
-\---
-
-**Tech Syndicate💚Byte**
 
